@@ -6,4 +6,8 @@ Welcome to the Windows10-Report wiki!
 
 [2. システム要求仕様](https://github.com/yky0126/Windows10-Report/wiki/2.-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A6%81%E6%B1%82%E4%BB%95%E6%A7%98)
 
-3. 特徴的な部分
+[3. 特徴的な部分](https://github.com/yky0126/Windows10-Report/wiki/3.-%E7%89%B9%E5%BE%B4%E7%9A%84%E3%81%AA%E9%83%A8%E5%88%86)
+
+4. ビルドバージョン
+
+5. 製品群
