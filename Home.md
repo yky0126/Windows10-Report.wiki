@@ -4,4 +4,4 @@ Welcome to the Windows10-Report wiki!
 
 [1. Windows 10](https://github.com/yky0126/Windows10-Report/wiki/1.-Windows-10)
 
-2. システム要求仕様
+[2. システム要求仕様](https://github.com/yky0126/Windows10-Report/wiki/2.-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A6%81%E6%B1%82%E4%BB%95%E6%A7%98)
