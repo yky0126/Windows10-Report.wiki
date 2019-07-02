@@ -8,6 +8,6 @@ Welcome to the Windows10-Report wiki!
 
 [3. 特徴的な部分](https://github.com/yky0126/Windows10-Report/wiki/3.-%E7%89%B9%E5%BE%B4%E7%9A%84%E3%81%AA%E9%83%A8%E5%88%86)
 
-4. ビルドバージョン
+[4. ビルドバージョン](https://github.com/yky0126/Windows10-Report/wiki/4.-%E3%83%93%E3%83%AB%E3%83%89%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
 
 5. 製品群
